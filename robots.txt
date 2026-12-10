@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kadhakal.melvinvarghese.in/sitemap.xml
